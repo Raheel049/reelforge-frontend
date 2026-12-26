@@ -12,9 +12,9 @@ export const AuthProvider = ({ children }) => {
     const checkAuthStatus = async () => {
       try {
         const response = await api.get('/auth/get-me');
-        if (response.data?.status && response.data?.user) {
-          setUser(response.data.user);
-          console.log(response.data.user);
+        const userData = response.data?.user || response.data?.data;
+        if (response.data?.status && userData) {
+          setUser(userData);
         } else {
           setUser(null);
         }

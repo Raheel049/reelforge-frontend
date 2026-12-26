@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Freebuff local project id
+.freebuff/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

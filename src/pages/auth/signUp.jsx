@@ -35,7 +35,7 @@ const SignUp = () => {
       setIsLoading(true);
       const response = await api.post("/auth/signup", user);
       if (response?.data?.status || response.data.message === 200) {
-        navigate("/login");
+        navigate("/otpVerify");
       }
     } catch (error) {
       const msg =
@@ -158,7 +158,7 @@ const SignUp = () => {
         <div className={styles.footer}>
           <span>Do you have an already Account?</span>
           <Link to="/login" className={styles.footerLink}>
-            Sign up
+            Sign in
           </Link>
         </div>
       </div>
